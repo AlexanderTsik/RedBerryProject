@@ -185,8 +185,8 @@ export default function ContinueLearning() {
       : cards.length === 2
         ? 'grid-cols-1 md:grid-cols-3'
         : cards.length === 3
-          ? 'grid-cols-1 md:grid-cols-2 xl:grid-cols-3'
-          : 'grid-cols-1 md:grid-cols-2 xl:grid-cols-4'
+          ? 'grid-cols-1 md:grid-cols-3 xl:grid-cols-3'
+          : 'grid-cols-1 md:grid-cols-3 xl:grid-cols-4'
 
   // ── Authenticated with enrollments: real cards ────────────────────────────
   return (
